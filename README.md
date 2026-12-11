@@ -21,7 +21,7 @@ I'm looking for **software engineering and machine learning roles from 2027**, a
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Pose Estimation & Form Coach](https://github.com/AbdullahMoSalem/Human_Pose_Estimation_For_Exercise_From_Feedback) | Fine-tuned HRNet-W32 (91.7% PCKh@0.5 on MPII) and a video coach that counts reps and flags bad form | PyTorch, OpenCV |
+| [Pose Estimation & Form Coach](https://github.com/AbdullahMoSalem/Human_Pose_Estimation_For_Exercise_Form_Feedback) | Fine-tuned HRNet-W32 (91.7% PCKh@0.5 on MPII) and a video coach that counts reps and flags bad form | PyTorch, OpenCV |
 | [F1 Podium Prediction & Knowledge Graph](https://github.com/AbdullahMoSalem/ACL_Milestone_2) | 75 years of Formula 1 in a Neo4j graph (~51k nodes, 163k relationships) and podium-prediction models | Python, Neo4j, scikit-learn |
 | [Bachelor's Thesis](https://github.com/AbdullahMoSalem/Bachelor-Thesis) | Machine-learning approach to identifying gene markers in brain cancer (TCGA glioblastoma) | R, DESeq2, ML |
 | [Titan Lane Defense](https://github.com/AbdullahMoSalem/Titan-Lane-Defense-Remastered) | Turn-based tower-defense game, remastered with original art ([original version](https://github.com/AbdullahMoSalem/Attack-On-Titan-Utopia)) | Java, JavaFX |
